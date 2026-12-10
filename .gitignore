@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Build & Vite
+dist/
+build/
+.vite/
+
+# Prisma - Database Lokal (pakai Neon, jadi tidak diupload)
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
